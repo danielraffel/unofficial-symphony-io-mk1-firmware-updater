@@ -2,6 +2,8 @@
 
 A native macOS firmware updater for the Apogee Symphony I/O (mk1). It installs the last firmware Apogee released for this unit (the set shipped with the Symphony I/O 5.4c installer) and runs on Apple silicon without Rosetta.
 
+**[Download the latest version](https://github.com/danielraffel/unofficial-symphony-io-mk1-firmware-updater/releases/latest)** (open the release page and download the .zip under Assets). Read the warnings below first.
+
 <img src="docs/updater-window.png" alt="The updater window: current and bundled versions of the firmware, main FPGA and each module, all up to date" width="560">
 
 This project is not made by, endorsed by, or supported by Apogee Electronics. "Apogee" and "Symphony I/O" are trademarks of their owner.
